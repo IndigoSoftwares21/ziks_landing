@@ -28,7 +28,11 @@ export const SITE_TAGLINE = "Naira, crypto and bills. One app.";
 /** Legal entity that operates Ziks (Terms, Privacy Policy, footer). */
 export const COMPANY_NAME = "FUFU SOFTWARES LIMITED";
 
-export const SUPPORT_EMAIL = "hello@ziks.app"; // TODO: confirm this inbox exists
+export const SUPPORT_EMAIL = "info@ziks.app";
+
+/** Support line in E.164 (for tel: links) and as shown to people. */
+export const SUPPORT_PHONE = "+2349063654421";
+export const SUPPORT_PHONE_DISPLAY = "+234 906 365 4421";
 
 export type Faq = { question: string; answer: string };
 
